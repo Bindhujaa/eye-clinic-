@@ -1,0 +1,10 @@
+{
+  "name": "the32dental-clinic-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix 32-Dental-main",
+    "build": "npm run build --prefix 32-Dental-main",
+    "lint": "npm run lint --prefix 32-Dental-main",
+    "preview": "npm run preview --prefix 32-Dental-main"
+  }
+}
